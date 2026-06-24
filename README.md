@@ -57,5 +57,3 @@ Random Forest is an ensemble learning algorithm that combines multiple decision 
 - Correlation Heatmap
 - Actual vs Predicted Price Scatter Plot
 - Sample Prediction Comparison Plot
-
-## Project Structure
